@@ -1,0 +1,330 @@
+.detail-page {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0 16px 48px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #6366f1;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 16px 0;
+  display: block;
+}
+
+.detail-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.detail-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.detail-info h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0;
+}
+
+.detail-info p {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 2px 0 0;
+}
+
+.detail-summary {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.summary-stat {
+  flex: 1;
+  background: #fff;
+  border-radius: 12px;
+  padding: 14px;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.stat-value {
+  display: block;
+  font-size: 24px;
+  font-weight: 700;
+  color: #6366f1;
+}
+
+.stat-label {
+  display: block;
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 2px;
+}
+
+/* Medical History */
+.history-section {
+  margin-bottom: 24px;
+}
+
+.history-toggle {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.toggle-icon {
+  transition: transform 0.2s;
+  font-size: 14px;
+}
+
+.toggle-icon.open {
+  transform: rotate(90deg);
+}
+
+.history-content {
+  margin-top: 8px;
+  padding: 16px;
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.history-group {
+  margin-bottom: 16px;
+}
+
+.history-group:last-child {
+  margin-bottom: 0;
+}
+
+.history-group h4 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0 0 8px;
+}
+
+.history-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.history-tag {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.tag-condition {
+  background: #ede9fe;
+  color: #5b21b6;
+}
+
+.tag-pain {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.tag-allergy {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.tag-med {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.history-notes {
+  font-size: 14px;
+  color: #374151;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Recommendations */
+.rec-section-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0 0 16px;
+}
+
+.rec-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.rec-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+  border-left: 4px solid #6366f1;
+}
+
+.rec-card.rec-completed {
+  border-left-color: #10b981;
+  opacity: 0.75;
+}
+
+.rec-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.rec-number {
+  font-size: 13px;
+  font-weight: 600;
+  color: #6366f1;
+}
+
+.rec-completed .rec-number {
+  color: #10b981;
+}
+
+.rec-badge {
+  font-size: 11px;
+  font-weight: 600;
+  background: #d1fae5;
+  color: #065f46;
+  padding: 2px 8px;
+  border-radius: 10px;
+  margin-left: 8px;
+}
+
+.rec-header-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rec-date {
+  font-size: 13px;
+  color: #6366f1;
+  font-weight: 500;
+}
+
+.rec-duration {
+  font-size: 13px;
+  color: #6b7280;
+  background: #f3f4f6;
+  padding: 3px 10px;
+  border-radius: 8px;
+}
+
+.rec-focus {
+  font-size: 17px;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin: 0 0 12px;
+}
+
+.rec-detail {
+  margin-bottom: 10px;
+}
+
+.rec-detail:last-child {
+  margin-bottom: 0;
+}
+
+.rec-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.rec-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.rec-tag {
+  background: #eef2ff;
+  color: #4338ca;
+  padding: 3px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.rec-pressure {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.rec-pressure-light {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.rec-pressure-medium {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.rec-pressure-firm {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.rec-precautions ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.rec-precautions li {
+  font-size: 13px;
+  color: #b45309;
+  line-height: 1.5;
+}
+
+.rec-notes {
+  font-size: 14px;
+  color: #374151;
+  line-height: 1.5;
+  margin: 0;
+}
